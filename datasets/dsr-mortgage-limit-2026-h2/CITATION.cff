@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite this specific Zenodo release when using the 160-scenario dataset."
+message: "Please cite the specific version used. The DOI records a historical registration whose current accessibility has not been verified. If using the GitHub-hosted dataset, cite its version and repository URL together with the Resimanor research article."
 title: "2026 H2 Korea Mortgage DSR Limit Scenario Dataset by Income, Existing Debt and Region"
 type: dataset
 version: "1.0"
@@ -7,9 +7,9 @@ date-released: 2026-10-08
 license: CC-BY-4.0
 authors:
   - name: "Resimanor"
-url: "https://doi.org/10.5281/zenodo.23231673"
+url: "https://resimanor.com/%EC%A3%BC%EB%8B%B4%EB%8C%80-%ED%95%9C%EB%8F%84/"
 repository-code: "https://github.com/cheer710815-hub/resimanor-housing-finance-data/tree/main/datasets/dsr-mortgage-limit-2026-h2"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.23231673"
-    description: "Version 1.0 Zenodo DOI"
+    description: "Historical version 1.0 Zenodo registration; current accessibility unverified"
