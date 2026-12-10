@@ -1,0 +1,15 @@
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Eun Kim
+Author-Name-First: Eun
+Author-Name-Last: Kim
+Author-Workplace-Name: AptToSell
+Title: Changes in Apartment Subscription Demand Concentration in South Korea, 2020-2026: Longitudinal Evidence and Composition-Adjusted Analysis
+Abstract: Using official Korea Real Estate Board Applyhome CSV files and an API snapshot collected on 28 November 2026, this research note examines first-priority general-supply applications across 2,500 apartment sale notices. For notices dated February-September, the share of applications to the top approximately 10 percent of notices fell from 77.916 percent in 2025 (186 notices) to 58.354 percent in 2026 (215 notices). Applications to the top group fell from 322,342 to 205,056 while those to remaining notices rose from 91,360 to 146,345. The decline persisted under descriptive standardization by region and initial general-supply size, and additionally by a listed-price proxy for private housing. The analysis extends the earlier 188-project private-housing study; exact sample overlap is not established. Incomplete public-housing coverage limits generalization. Results are descriptive, not causal estimates or counts of unique applicants.
+Creation-Date: 2026-11-29
+Number: 2
+Classification-JEL: R21, R31, C81
+Keywords: South Korea, housing demand, apartment subscriptions, demand concentration, longitudinal comparison, composition standardization
+Note: ER01 v1.0, research note not peer reviewed. AI-assisted analysis and drafting. Associated aggregate dataset DOI: 10.7910/DVN/5OWZ8J. Earlier 188-project study DOI: 10.5281/zenodo.23206833; not an identifier for ER01. Public aggregate data do not permit full independent reproduction from raw inputs.
+Handle: RePEc:gyv:aptsub:2
+File-URL: https://apttosell.com/2026-housing-subscription-demand-concentration/#er01-longitudinal
+File-Format: text/html
