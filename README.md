@@ -21,7 +21,7 @@ For current methodology, machine-readable files, updates, and citation informati
 
 ## Website
 
-- https://resimanor.com/
+- [https://resimanor.com/](https://resimanor.com/)
 
 ## Canonical data source
 
@@ -96,7 +96,7 @@ The study compares months 1–3 and 22–24 of selected maintenance-cost compone
 
 ### Korea Bogeumjari Loan Rates 2026
 
-- Canonical source: https://resimanor.com/%eb%b3%b4%ea%b8%88%ec%9e%90%eb%a6%ac%eb%a1%a0/
+- Canonical source: [https://resimanor.com/%eb%b3%b4%ea%b8%88%ec%9e%90%eb%a6%ac%eb%a1%a0/](https://resimanor.com/%eb%b3%b4%ea%b8%88%ec%9e%90%eb%a6%ac%eb%a1%a0/)
 - Kaggle dataset: https://www.kaggle.com/datasets/resimanor/korea-bogeumjari-loan-rates-2026
 
 보금자리론 만기별 금리와 주요 조건을 비교할 수 있도록 정리한 공개 데이터입니다.
